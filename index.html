@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Academia Mediterrania</title>
+    <style>
+        :root {
+            --blue: #1B4965;
+            --terracotta: #C85A32;
+            --cream: #F8F5F0;
+            --gold: #C5A059;
+            --dark: #2B2D2F;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Georgia, serif; background: var(--cream); color: var(--dark); line-height: 1.6; }
+        
+        header {
+            background: #fff;
+            border-bottom: 3px solid var(--gold);
+            padding: 1.2rem 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { font-size: 1.3rem; color: var(--blue); text-transform: uppercase; letter-spacing: 1.5px; }
+        nav a { text-decoration: none; color: var(--dark); margin-left: 1.5rem; font-family: sans-serif; font-size: 0.85rem; text-transform: uppercase; }
+        nav a:hover { color: var(--terracotta); }
+
+        .hero {
+            background: var(--blue);
+            color: #fff;
+            text-align: center;
+            padding: 5rem 10%;
+            border-bottom: 4px solid var(--terracotta);
+        }
+        .hero span { color: var(--gold); font-family: sans-serif; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; }
+        .hero h2 { font-size: 2.6rem; margin: 0.8rem 0 1.2rem; font-weight: normal; }
+        .hero p { max-width: 650px; margin: 0 auto 2rem; font-size: 1.1rem; opacity: 0.9; }
+        .btn {
+            background: var(--terracotta);
+            color: #fff;
+            padding: 0.8rem 1.8rem;
+            text-decoration: none;
+            font-family: sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        main { max-width: 1100px; margin: 4rem auto; padding: 0 5%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin-bottom: 3rem; }
+        .card { background: #fff; padding: 2rem; border-top: 3px solid var(--blue); box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .card h3 { color: var(--blue); margin-bottom: 0.8rem; font-weight: normal; }
+
+        .word-box {
+            background: #fff;
+            padding: 2.5rem;
+            border-left: 4px solid var(--gold);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        .word-box h4 { font-size: 2rem; color: var(--blue); font-style: italic; font-weight: normal; }
+        .word-box small { color: var(--terracotta); font-family: sans-serif; text-transform: uppercase; letter-spacing: 1.5px; }
+
+        footer { background: var(--blue); color: #ccc; text-align: center; padding: 2rem; font-family: sans-serif; font-size: 0.85rem; }
+        @media (max-width: 650px) { header { flex-direction: column; gap: 0.8rem; } nav a { margin: 0 0.7rem; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>✦ L'Academia Mediterrania</h1>
+        <nav>
+            <a href="#denovi">De novi</a>
+            <a href="#ditsiunario">Lo Ditsiunario</a>
+            <a href="#declinatro">Il Declinatro</a>
+            <a href="#coniuhatro">Il Coniuhatro</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <span>L'Academia Mediterrania</span>
+        <h2>Uno Mare, Una Eredità, Una Lingua Viven</h2>
+        <a href="#lexicon" class="btn">Consoltare lo Ditsiunario</a>
+    </section>
+
+    <main>
+
+        <div class="word-box" id="lexicon">
+            <div>
+                <small>Ditsio lio Diurni</small>
+                <h4>appellare</h4>
+                <span>/ap.pel.'la.re/ • verbo</span>
+            </div>
+            <p style="flex: 1; min-width: 250px;">
+                <strong>1.</strong> contingre aliche per telefono, clamare au parlare sonorè, au donare 'no nomen au 'no titulo ad aliche au alichid<br>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 L'Academia Mediterrania
+    </footer>
+
+</body>
+</html>
